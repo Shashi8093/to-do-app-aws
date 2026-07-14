@@ -1,0 +1,9 @@
+version = 0.1
+[default]
+[default.deploy]
+[default.deploy.parameters]
+stack_name = "todo-houessou-com"
+s3_prefix = "todo-houessou-com"
+region = "us-east-1"
+capabilities = "CAPABILITY_IAM"
+image_repositories = []
